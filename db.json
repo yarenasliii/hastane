@@ -1,0 +1,256 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "role": "secretary",
+      "clinicId": null,
+      "name": "Ayşe Yılmaz"
+    },
+    {
+      "id": "14",
+      "role": "secretary",
+      "clinicId": null,
+      "name": "Zeynep Kaya"
+    },
+    {
+      "id": "2",
+      "role": "clinic_doctor",
+      "clinicId": "c1",
+      "name": "Dr. Ali Veli"
+    },
+    {
+      "id": "3",
+      "role": "clinic_doctor",
+      "clinicId": "c1",
+      "name": "Dr. Ayşe Yılmaz"
+    },
+    {
+      "id": "4",
+      "role": "clinic_doctor",
+      "clinicId": "c2",
+      "name": "Dr. Mehmet Yılmaz"
+    },
+    {
+      "id": "5",
+      "role": "clinic_doctor",
+      "clinicId": "c2",
+      "name": "Dr. Fatma Şahin"
+    },
+    {
+      "id": "6",
+      "role": "clinic_doctor",
+      "clinicId": "c3",
+      "name": "Dr. Ahmet Çelik"
+    },
+    {
+      "id": "7",
+      "role": "clinic_doctor",
+      "clinicId": "c3",
+      "name": "Dr. Elif Demir"
+    },
+    {
+      "id": "8",
+      "role": "clinic_doctor",
+      "clinicId": "c4",
+      "name": "Dr. Burak Can"
+    },
+    {
+      "id": "9",
+      "role": "clinic_doctor",
+      "clinicId": "c4",
+      "name": "Dr. Gizem Arslan"
+    },
+    {
+      "id": "10",
+      "role": "clinic_doctor",
+      "clinicId": "c5",
+      "name": "Dr. Caner Tekin"
+    },
+    {
+      "id": "11",
+      "role": "clinic_doctor",
+      "clinicId": "c5",
+      "name": "Dr. Selin Aydın"
+    },
+    {
+      "id": "12",
+      "role": "er_doctor",
+      "clinicId": "er",
+      "name": "Dr. Hakan Öztürk"
+    },
+    {
+      "id": "13",
+      "role": "er_doctor",
+      "clinicId": "er",
+      "name": "Dr. Merve Kılıç"
+    }
+  ],
+  "patients": [
+    {
+      "id": "p1",
+      "hastaNo": "HY-1001",
+      "tcNo": "12345678901",
+      "adSoyad": "Mehmet Demir",
+      "dogumTarihi": "1980-05-15",
+      "kanGrubu": "0+",
+      "cinsiyet": "Erkek",
+      "adres": "İstanbul",
+      "telefon": "5551234567",
+      "sigortaTuru": "SGK",
+      "kronikHastaliklar": [
+        "Hipertansiyon"
+      ],
+      "alerjiler": "Penisilin"
+    },
+    {
+      "id": "p2",
+      "hastaNo": "HY-1002",
+      "tcNo": "98765432109",
+      "adSoyad": "Zeynep Aslan",
+      "dogumTarihi": "1992-08-22",
+      "kanGrubu": "A-",
+      "cinsiyet": "Kadın",
+      "adres": "Ankara",
+      "telefon": "5329876543",
+      "sigortaTuru": "Özel Sigorta",
+      "kronikHastaliklar": [],
+      "alerjiler": "Bilinmiyor"
+    },
+    {
+      "id": "p3",
+      "hastaNo": "HY-1003",
+      "tcNo": "56473829105",
+      "adSoyad": "Can Yücel",
+      "dogumTarihi": "1975-11-03",
+      "kanGrubu": "B+",
+      "cinsiyet": "Erkek",
+      "adres": "İzmir",
+      "telefon": "5054567890",
+      "sigortaTuru": "SGK",
+      "kronikHastaliklar": [
+        "Diyabet",
+        "Astım"
+      ],
+      "alerjiler": "Polen"
+    },
+    {
+      "id": "p4",
+      "hastaNo": "HY-1004",
+      "tcNo": "44332211009",
+      "adSoyad": "Elif Kara",
+      "dogumTarihi": "2005-02-14",
+      "kanGrubu": "AB+",
+      "cinsiyet": "Kadın",
+      "adres": "Bursa",
+      "telefon": "5441112233",
+      "sigortaTuru": "Yeşil Kart",
+      "kronikHastaliklar": [],
+      "alerjiler": "Bilinmiyor"
+    },
+    {
+      "tcNo": "11111111111",
+      "adSoyad": "aaaaa",
+      "dogumTarihi": "1910-02-12",
+      "cinsiyet": "erkek",
+      "telefon": "11111",
+      "id": "mCdEUEYVK8I",
+      "hastaNo": "HY-1270",
+      "kronikHastaliklar": [],
+      "alerjiler": "Bilinmiyor",
+      "sigortaTuru": "SGK"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a0",
+      "patientId": "p1",
+      "doctorId": 4,
+      "clinicId": "c2",
+      "tarih": "2026-06-20",
+      "saat": "11:00",
+      "durum": "tamamlandi",
+      "odemeDurumu": "ödendi",
+      "siraNo": 5
+    },
+    {
+      "id": "a00",
+      "patientId": "p1",
+      "doctorId": 2,
+      "clinicId": "c1",
+      "tarih": "2026-06-25",
+      "saat": "14:30",
+      "durum": "tamamlandi",
+      "odemeDurumu": "ödendi",
+      "siraNo": 12
+    },
+    {
+      "id": "a1",
+      "patientId": "p1",
+      "doctorId": 2,
+      "clinicId": "c1",
+      "tarih": "2026-07-05",
+      "saat": "09:00",
+      "durum": "tamamlandi",
+      "odemeDurumu": "ödendi",
+      "siraNo": 1
+    },
+    {
+      "id": "rNsWuC4dQr0",
+      "patientId": "p2",
+      "doctorId": 2,
+      "clinicId": "c1",
+      "tarih": "2026-07-05",
+      "saat": "09:30",
+      "durum": "bekliyor",
+      "odemeDurumu": "bekliyor",
+      "siraNo": 2
+    },
+    {
+      "id": "ALcnWZnJ6Qo",
+      "patientId": "p3",
+      "doctorId": 2,
+      "clinicId": "c1",
+      "tarih": "2026-07-05",
+      "saat": "10:00",
+      "durum": "tamamlandi",
+      "odemeDurumu": "bekliyor",
+      "siraNo": 3
+    },
+    {
+      "id": "1d1_Cavp1-Y",
+      "patientId": "p4",
+      "doctorId": 2,
+      "clinicId": "c1",
+      "tarih": "2026-07-05",
+      "saat": "10:30",
+      "durum": "bekliyor",
+      "odemeDurumu": "bekliyor",
+      "siraNo": 4
+    },
+    {
+      "id": "appt_future_1",
+      "patientId": "p1",
+      "doctorId": 2,
+      "clinicId": "c1",
+      "tarih": "2026-07-06",
+      "saat": "09:00",
+      "durum": "bekliyor",
+      "odemeDurumu": "ödendi",
+      "siraNo": 1
+    },
+    {
+      "id": "appt_future_2",
+      "patientId": "p2",
+      "doctorId": 2,
+      "clinicId": "c1",
+      "tarih": "2026-07-07",
+      "saat": "10:00",
+      "durum": "bekliyor",
+      "odemeDurumu": "ödendi",
+      "siraNo": 2
+    }
+  ],
+  "medical_records": [],
+  "lab_results": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
